@@ -45,7 +45,7 @@ Node.js, Twilio Conversation Relay, WebSockets, OpenAI-compatible LLM API, JSON 
 ## Testing access
 
 Phone number: TO BE ADDED AFTER TWILIO NUMBER IS CONNECTED  
-Public repository: TO BE ADDED AFTER GITHUB PUBLICATION  
+Public repository: https://github.com/Lordws231/oruva-voice-agent  
 YouTube demo under 3 minutes: TO BE ADDED AFTER RECORDING
 
 ## Submission checklist
